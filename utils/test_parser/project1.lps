@@ -52,8 +52,8 @@
         <Loaded Value="True"/>
         <UsageCount Value="200"/>
         <EditorIndex Value="5"/>
-        <TopLine Value="410"/>
-        <CursorPos X="14" Y="427"/>
+        <TopLine Value="1482"/>
+        <CursorPos X="3" Y="1484"/>
         <Bookmarks Count="2">
           <Item0 Y="573" ID="9"/>
           <Item1 Y="673" ID="4"/>
@@ -73,8 +73,8 @@
         <Loaded Value="True"/>
         <UsageCount Value="200"/>
         <EditorIndex Value="6"/>
-        <TopLine Value="209"/>
-        <CursorPos X="14" Y="224"/>
+        <TopLine Value="220"/>
+        <CursorPos X="14" Y="234"/>
       </Unit>
       <Unit>
         <Filename Value="../../sql_engine/PostgreSQL/pgsqltextunit.pas"/>
@@ -108,11 +108,11 @@
         <UsageCount Value="201"/>
         <IsVisibleTab Value="True"/>
         <EditorIndex Value="1"/>
-        <TopLine Value="14968"/>
-        <CursorPos X="28" Y="14983"/>
+        <TopLine Value="20702"/>
+        <CursorPos X="32" Y="20719"/>
         <Bookmarks Count="2">
-          <Item0 X="3" Y="19142" Left="1" Top="19128" ID="1"/>
-          <Item1 X="3" Y="14926" Left="1" Top="14922" ID="2"/>
+          <Item0 X="3" Y="19144" Left="1" Top="19130" ID="1"/>
+          <Item1 X="3" Y="14928" Left="1" Top="14924" ID="2"/>
         </Bookmarks>
       </Unit>
       <Unit>
@@ -209,21 +209,21 @@
       <Unit>
         <Filename Value="../../sql_engine/sqlengineinternaltoolsunit.pas"/>
         <UnitName Value="SQLEngineInternalToolsUnit"/>
-        <UsageCount Value="185"/>
+        <UsageCount Value="187"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="87"/>
         <CursorPos X="11" Y="104"/>
       </Unit>
       <Unit>
         <Filename Value="../../sql_engine/mssql/mssql_engine.pas"/>
-        <UsageCount Value="116"/>
+        <UsageCount Value="118"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="2352"/>
         <CursorPos Y="2368"/>
       </Unit>
       <Unit>
         <Filename Value="../../sql_engine/mssql/mssql_sql_parser.pas"/>
-        <UsageCount Value="116"/>
+        <UsageCount Value="118"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="3407"/>
         <CursorPos X="69" Y="3429"/>
@@ -235,7 +235,7 @@
       <Unit>
         <Filename Value="../../assistent/assisttypesunit.pas"/>
         <UnitName Value="assistTypesUnit"/>
-        <UsageCount Value="36"/>
+        <UsageCount Value="38"/>
         <EditorIndex Value="-1"/>
         <TopLine Value="4"/>
       </Unit>
@@ -550,126 +550,126 @@
         <CursorPos X="16" Y="33"/>
       </Unit>
     </Units>
-    <JumpHistory HistoryIndex="27">
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="445" Column="14" TopLine="430"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="20502" Column="3" TopLine="20498"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="451" Column="14" TopLine="431"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="20820" Column="31" TopLine="20804"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="445" Column="59" TopLine="429"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="20502" Column="17" TopLine="20488"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
+        <Caret Line="20903" Column="33" TopLine="20888"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
+        <Caret Line="620" Column="17" TopLine="605"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
+        <Caret Line="260" Column="3" TopLine="245"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
+        <Caret Line="229" Column="30" TopLine="204"/>
+      </Position>
+      <Position>
+        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
+        <Caret Line="2041" Column="25" TopLine="2038"/>
+      </Position>
       <Position>
         <Filename Value="../../sql_objects/sqlobjects.pas"/>
-        <Caret Line="409" Column="5" TopLine="391"/>
+        <Caret Line="419" Column="28" TopLine="393"/>
       </Position>
       <Position>
-        <Filename Value="../../sql_engine/firebird/fb_sqlparserunit.pas"/>
-        <Caret Line="6126" TopLine="6108"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fb_sqlparserunit.pas"/>
-        <Caret Line="6129" TopLine="6108"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fb_sqlparserunit.pas"/>
-        <Caret Line="6127" Column="18" TopLine="6108"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fb_sqlparserunit.pas"/>
-        <Caret Line="783" Column="15" TopLine="765"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
-        <Caret Line="245" Column="3" TopLine="227"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
-        <Caret Line="227" Column="3" TopLine="195"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
-        <Caret Line="2032" Column="3" TopLine="2028"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fbsqlengineunit.pas"/>
-        <Caret Line="4556" Column="51" TopLine="4540"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fbsqlengineunit.pas"/>
-        <Caret Line="4709" Column="3" TopLine="4686"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/firebird/fb_sqlparserunit.pas"/>
-        <Caret Line="1122" Column="3" TopLine="1099"/>
+        <Filename Value="../../sql_objects/sqlobjects.pas"/>
+        <Caret Line="1484" Column="3" TopLine="1482"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="13184" Column="28" TopLine="13160"/>
+        <Caret Line="20908" Column="3" TopLine="20888"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="1714" Column="15" TopLine="1698"/>
+        <Caret Line="445" Column="16" TopLine="426"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14952" Column="7" TopLine="14926"/>
+        <Caret Line="20716" TopLine="20702"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14935" Column="61" TopLine="14927"/>
+        <Caret Line="20689" Column="25" TopLine="20671"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="1545" Column="15" TopLine="1520"/>
+        <Caret Line="449" Column="15" TopLine="436"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="1540" Column="40" TopLine="1520"/>
+        <Caret Line="20609" Column="53" TopLine="20614"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14953" Column="25" TopLine="14946"/>
+        <Caret Line="450" Column="15" TopLine="435"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="1546" Column="40" TopLine="1530"/>
+        <Caret Line="20718" Column="27" TopLine="20698"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14940" Column="58" TopLine="14922"/>
+        <Caret Line="449" Column="24" TopLine="441"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="973" Column="15" TopLine="952"/>
+        <Caret Line="20719" Column="18" TopLine="20699"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="19134" Column="3" TopLine="19120"/>
+        <Caret Line="20770" Column="39" TopLine="20748"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="1537" Column="18" TopLine="1513"/>
+        <Caret Line="451" Column="15" TopLine="437"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14926" Column="3" TopLine="14922"/>
+        <Caret Line="20809" Column="22" TopLine="20794"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="19461" TopLine="19450"/>
+        <Caret Line="472" Column="83" TopLine="452"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14965" TopLine="14935"/>
+        <Caret Line="452" Column="14" TopLine="445"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14943" Column="5" TopLine="14920"/>
+        <Caret Line="20811" Column="23" TopLine="20794"/>
       </Position>
       <Position>
         <Filename Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Caret Line="14983" Column="31" TopLine="14968"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
-        <Caret Line="224" Column="14" TopLine="209"/>
-      </Position>
-      <Position>
-        <Filename Value="../../sql_engine/fbmsqlparserunit.pas"/>
-        <Caret Line="2022" Column="3" TopLine="2020"/>
+        <Caret Line="451" Column="15" TopLine="438"/>
       </Position>
     </JumpHistory>
     <RunParams>
@@ -691,7 +691,7 @@
         <WatchScope Value="wpsLocal"/>
         <WatchKind Value="wpkWrite"/>
         <Source Value="../../sql_engine/PostgreSQL/pg_sqlparserunit.pas"/>
-        <Line Value="3669"/>
+        <Line Value="3671"/>
       </Item>
       <Item>
         <Kind Value="bpkSource"/>

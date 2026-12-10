@@ -1067,7 +1067,10 @@ begin
     if Pos('"', edtName.Text) = 0 then
       FCmd.Name:=LowerCase(edtName.Text)
     else
-      FCmd.Name:=LowerCase(edtName.Text)
+      FCmd.Name:=LowerCase(edtName.Text);
+
+    FCmd.IsTableFunction:=RadioGroup1.ItemIndex = 2;
+//    TPGFunction(DBObject).ist
   end;
 
   FCntOutput:=0;

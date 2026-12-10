@@ -428,12 +428,13 @@ type
     FAVGRows: integer;
     FBodyStringTag: string;
     FCost: integer;
+    FIsTableFunction: Boolean;
     FisWindow: boolean;
     FLanguage: string;
     FPGSQLDropFunction: TPGSQLDropFunction;
     FRetParam: TSQLParserField;
     FCurParam: TSQLParserField;
-    FOutput:TSQLFields;
+    //FOutput:TSQLFields;
     FSetOF: boolean;
     FStrict: TPGStrictRule;
     FVolatilityCategories: TPGSPVolatCat;
@@ -468,6 +469,7 @@ type
     property PGSQLDropFunction:TPGSQLDropFunction read GetPGSQLDropFunction;
     property FunctionName:string read GetFunctionName;
     property IsDropFunction:boolean read GetIsDropFunction;
+    property IsTableFunction:Boolean read FIsTableFunction write FIsTableFunction;
   end;
 
   { TPGSQLAlterFunction }
@@ -20499,7 +20501,7 @@ end;
 
 function TPGSQLCreateFunction.GetOutput: TSQLFields;
 begin
-  Result:=FOutput;
+  Result:=Fields;
 end;
 
 function TPGSQLCreateFunction.GetFunctionName: string;
@@ -20712,6 +20714,11 @@ begin
     109,
     110:FCurParam:=nil;
      17:FRetParam:=Output.AddParamWithType('', AWord);
+     18:begin
+          FRetParam:=nil;
+          IsTableFunction:=true;
+
+        end;
      19:FRetParam:=Output.AddParam(AWord);
      20:if Assigned(FRetParam) then FRetParam.TypeName:=AWord;
      21:FSetOF:=true;
@@ -20802,7 +20809,7 @@ begin
     S:=S + Output[0].TypeName + LineEnding
   end
   else
-  if Output.Count > 1 then
+  if {Output.Count > 1} IsTableFunction then
   begin
     S:=S + 'RETURNS TABLE ('+LineEnding;
     S1:='';
@@ -20896,12 +20903,12 @@ begin
   inherited Create(AParent);
   ObjectKind:=okStoredProc;
   FSQLCommentOnClass:=TPGSQLCommentOn;
-  FOutput:=TSQLFields.Create('"');
+//  FOutput:=TSQLFields.Create('"');
 end;
 
 destructor TPGSQLCreateFunction.Destroy;
 begin
-  FreeAndNil(FOutput);
+//  FreeAndNil(FOutput);
   if Assigned(FPGSQLDropFunction) then
     FreeAndNil(FPGSQLDropFunction);
   inherited Destroy;

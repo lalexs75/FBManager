@@ -6580,6 +6580,10 @@ msgstr "Запись временной метки в лог"
 msgid "Yes"
 msgstr "Да"
 
+#: fbmtabdelimiterdataexporterunit.tabscsvdescription
+msgid "Tab-Separated Values (CSV)"
+msgstr ""
+
 #: fb_utils.sdescbigint
 msgid "8-byte integer type"
 msgstr "8-ми битное целое число"

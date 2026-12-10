@@ -132,7 +132,7 @@ uses
   FBSQLEngineSecurityUnit, fbmFBUserMainEditorUnit, fdbmVisualOptionsUnit,
   fdbmIOConfigPageUnit, assistTypesUnit, assistMainUnit,
   fbmCFColorMarksPageUnit, fbmFBRecompileIndexUnit,
-  fbmTransactionMonitor_ConnectionsUnit;
+  fbmTransactionMonitor_ConnectionsUnit, fbmTabDelimiterDataExporterUnit;
 
 {$R IBManager.res}
 
